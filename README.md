@@ -1,5 +1,7 @@
 # Spring Security Essentials 🔐
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Spring Security Essentials banner"/></p>
+
 > My complete learning journey through **Spring Security**: how it works internally, then a hands-on **JWT authentication** implementation with a custom filter chain.
 
 ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
